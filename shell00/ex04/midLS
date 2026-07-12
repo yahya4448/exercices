@@ -1,0 +1,7 @@
+ls -mpt
+
+# -m : Sépare les éléments par une virgule et un espace.
+
+# -p : Ajoute un / après le nom des répertoires.
+
+# -t : Trie par date de modification (du plus récent au plus ancien).
